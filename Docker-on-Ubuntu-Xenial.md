@@ -1,3 +1,5 @@
+### Update your apt sources
+
 ```sh
 $ sudo apt-get update
 $ sudo apt-get install apt-transport-https ca-certificates
@@ -20,6 +22,8 @@ $ sudo apt-get update
 $ sudo apt-get purge lxc-docker
 $ apt-cache policy docker-engine
 ```
+
+### Prerequisites
 
 ```sh
 $ sudo apt-get update
